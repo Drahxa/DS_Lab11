@@ -65,9 +65,73 @@ public class TestTree
 	public void run()
 	{
 		
+		// DUCK
 		check(Strings.IS_IT_ALIVE);
         say("Y");
         //now what? Think of all the input and outputs here...
+		check(Strings.IS_IT_A + Strings.DUCK);
+		say("Y");
+		check(Strings.I_WIN);
+		check(Strings.PLAY_AGAIN);
+		say("Y");
+
+		check(Strings.IS_IT_ALIVE);
+        say("Y");
+        //now what? Think of all the input and outputs here...
+		check(Strings.IS_IT_A + Strings.DUCK);
+		say("N");
+		check(Strings.WHAT_IS_THE_ANSWER);
+		say("Cat");
+
+		check(Strings.NEW_QUESTION + Strings.DUCK + "and a Cat");
+		say("Does it have fur?");
+		check("Answering yes to Does it have fur? means Cat?");
+		say("n");
+		check(Strings.THANKS);
+
+		check(Strings.PLAY_AGAIN);
+		say("Y");
+		check(Strings.IS_IT_ALIVE);
+		say("Y");
+		check("Does it have fur?");
+		say("Y");
+		check(Strings.IS_IT_A + Strings.DUCK);
+		say("N");
+		check(Strings.WHAT_IS_THE_ANSWER);
+		say("Cat");
+
+		check(Strings.NEW_QUESTION + Strings.DUCK + " and a Cat");
+		say("Is it cute");
+
+		check("Answering yes to Is it cute means Cat?");
+		say("N");
+		check(Strings.THANKS);
+
+		check(Strings.PLAY_AGAIN);
+		say("Y");
+		check(Strings.IS_IT_ALIVE);
+		say("Y");
+		check("Does it have fur?");
+		say("Y");
+		check("Is it cute");
+		say("N");
+		check("Is it a Cat?");
+		say("Y");
+		check(Strings.I_WIN);
+		check(Strings.PLAY_AGAIN);
+
+		say("Y");
+		check(Strings.IS_IT_ALIVE);
+		say("N");
+		check(Strings.IS_IT_A + "Rock?");
+		say("Y");
+		check(Strings.I_WIN);
+		check(Strings.PLAY_AGAIN);
+		say("N");
+
+
+
+
 		
 
         
