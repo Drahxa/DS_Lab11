@@ -69,7 +69,7 @@ public class TestTree
 		check(Strings.IS_IT_ALIVE);
         say("Y");
         //now what? Think of all the input and outputs here...
-		check(Strings.IS_IT_A + Strings.DUCK);
+		check(Strings.IS_IT_A + Strings.DUCK + "?");
 		say("Y");
 		check(Strings.I_WIN);
 		check(Strings.PLAY_AGAIN);
@@ -78,12 +78,12 @@ public class TestTree
 		check(Strings.IS_IT_ALIVE);
         say("Y");
         //now what? Think of all the input and outputs here...
-		check(Strings.IS_IT_A + Strings.DUCK);
+		check(Strings.IS_IT_A + Strings.DUCK + "?");
 		say("N");
 		check(Strings.WHAT_IS_THE_ANSWER);
 		say("Cat");
 
-		check(Strings.NEW_QUESTION + Strings.DUCK + "and a Cat");
+		check(Strings.NEW_QUESTION + Strings.DUCK + " and a Cat");
 		say("Does it have fur?");
 		check("Answering yes to Does it have fur? means Cat?");
 		say("n");
@@ -95,7 +95,7 @@ public class TestTree
 		say("Y");
 		check("Does it have fur?");
 		say("Y");
-		check(Strings.IS_IT_A + Strings.DUCK);
+		check(Strings.IS_IT_A + Strings.DUCK + "?");
 		say("N");
 		check(Strings.WHAT_IS_THE_ANSWER);
 		say("Cat");
@@ -125,9 +125,33 @@ public class TestTree
 		say("N");
 		check(Strings.IS_IT_A + "Rock?");
 		say("Y");
+
+		check(Strings.I_WIN);
+		check(Strings.PLAY_AGAIN);
+		say("Y");
+		check(Strings.IS_IT_ALIVE);
+		say("N");
+		check(Strings.IS_IT_A + "Rock?");
+		say("N");
+		check(Strings.WHAT_IS_THE_ANSWER);
+		say("Paper");
+		check(Strings.NEW_QUESTION + "Rock and a Paper");
+		say("Does it tear?");
+		check("Answering yes to Does it tear? means Paper?");
+		say("Y");
+		check(Strings.THANKS);
+		check(Strings.PLAY_AGAIN);
+		say("Y");
+		check(Strings.IS_IT_ALIVE);
+		say("N");
+		check("Does it tear?");
+		say("Y");
+		check(Strings.IS_IT_A + "Paper?");
+		say("Y");
 		check(Strings.I_WIN);
 		check(Strings.PLAY_AGAIN);
 		say("N");
+		
 
 
 
